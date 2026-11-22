@@ -89,5 +89,5 @@ def delete_conversation(id_con : int):
     database.delete_conversation(id_con)
     return {"reply" : f"delete con : {id_con}"}
 
-hi
+
 #git add . && git commit -m "update" && git push
