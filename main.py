@@ -88,3 +88,6 @@ def delete_conversation(id_con : int):
         raise HTTPException(status_code=404, detail=f"id {id_con} is not found in db")
     database.delete_conversation(id_con)
     return {"reply" : f"delete con : {id_con}"}
+
+hi
+#git add . && git commit -m "update" && git push
