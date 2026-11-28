@@ -64,14 +64,20 @@ source .venv/bin/activate
 ```
 3. Install the dependencies:
 
-```pip install -r requirements.txt```
+```
+pip install -r requirements.txt
+```
 
 4. Create a .env file in the project root and set a secret key:
 
-```GROQ_API_KEY=replace-with-api-key```
+```
+GROQ_API_KEY=replace-with-api-key
+```
 Create API Key from : https://console.groq.com/keys
 
 5. Start the Server:
-```uvicorn main:app --reload --host 127.0.0.1 --port 3000```
+```
+uvicorn main:app --reload --host 127.0.0.1 --port 3000
+```
 
 The API documentation is available at http://127.0.0.1:3000/docs. The SQLite database and tables are initialized when the application starts.
